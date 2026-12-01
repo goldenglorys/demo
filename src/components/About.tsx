@@ -63,7 +63,7 @@ export default function About() {
                   marginBottom: 32,
                 }}
               >
-                Why I started Well-being Matters.
+                Meet the Founder
               </h2>
             </Reveal>
 
