@@ -9,9 +9,7 @@ export const LINKS = {
   africanRecipes: "https://selar.com/71175r894e",
   youtube: "https://youtube.com/@TheWell-beingMatters",
   instagram: "https://instagram.com/nutritionwithdrmary",
-  // TODO(client): paste the real Constant Contact signup link, either here or
-  // via the NEXT_PUBLIC_CONSTANT_CONTACT_URL env var in Vercel.
-  newsletter: process.env.NEXT_PUBLIC_CONSTANT_CONTACT_URL || COMMUNITY,
+  newsletter: "https://lp.constantcontactpages.com/sl/RBM4Uex/ExclusivewithDrMary",
   // TODO(client): course waitlist link (course launches in January).
   courseWaitlist: process.env.NEXT_PUBLIC_COURSE_WAITLIST_URL || COMMUNITY,
   // TODO(client): purchase link for "Nourish & Thrive™ Recipe Collection".
